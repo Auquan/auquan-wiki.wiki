@@ -1,4 +1,4 @@
-### HOST: `https://auquan-backend.herokuapp.com`
+
 
 #### API `/api/competition/getLiveCompetition`
 ##### HTTP Method: GET
