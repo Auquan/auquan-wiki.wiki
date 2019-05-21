@@ -4,7 +4,7 @@
 ##### HTTP Method: GET
 ##### Returns: list of live competions on qunat-quest platform
 ##### Field descriptions
-* `error`: `true` if response is OK(200) or `false` for bad response
+* `error`: `false` if response is OK(200) or `true` for bad response
 * `message`: response status message
 * `data`: array of live competitions.
 ##### Sample Response Body:
